@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 // js/form-validation.js — Contact form validation and frontend-only simulation handler
+=======
+// js/form-validation.js — Contact form validation and AJAX handler
+>>>>>>> 228b36394277fd03aa67eff70b90d0a80fa0c62d
 
 document.addEventListener('DOMContentLoaded', () => {
   const form = document.getElementById('contactForm');
@@ -42,12 +46,21 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
+<<<<<<< HEAD
     // Update button visual state to simulate loading
+=======
+    // Prepare payload
+    const formData = new FormData(form);
+    formData.append('ajax', '1'); // Flag to indicate AJAX request to the backend
+
+    // Update button visual state
+>>>>>>> 228b36394277fd03aa67eff70b90d0a80fa0c62d
     const originalBtnText = btn.innerHTML;
     btn.innerHTML = 'Sending... <span class="spinner"></span>';
     btn.disabled = true;
 
     try {
+<<<<<<< HEAD
       // Simulate network request latency of 800ms
       await new Promise(resolve => setTimeout(resolve, 800));
 
@@ -68,6 +81,30 @@ document.addEventListener('DOMContentLoaded', () => {
       form.reset();
     } catch (error) {
       showNotice('Could not send message. Please try again.', 'error');
+=======
+      const response = await fetch(form.action, {
+        method: 'POST',
+        body: formData,
+        headers: {
+          'X-Requested-With': 'XMLHttpRequest'
+        }
+      });
+
+      if (!response.ok) {
+        throw new Error('Network response was not ok');
+      }
+
+      const result = await response.json();
+
+      if (result.success) {
+        showNotice(result.message, 'success');
+        form.reset();
+      } else {
+        showNotice(result.message || 'An error occurred. Please try again.', 'error');
+      }
+    } catch (error) {
+      showNotice('Could not send message. Please check your internet connection and try again.', 'error');
+>>>>>>> 228b36394277fd03aa67eff70b90d0a80fa0c62d
     } finally {
       // Re-enable button
       btn.innerHTML = originalBtnText;
