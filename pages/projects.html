@@ -3,38 +3,60 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projects — Hansh Raj Joshi</title>
+  <title>Projects Portfolio | Hansh Raj Joshi</title>
+  <meta name="description" content="Explore projects built by Hansh Raj Joshi, software developer. Includes Blood Donation Portal, Expense Tracker, and detailed technologies used." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.hanshrajjoshi.com.np/pages/projects.html" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.hanshrajjoshi.com.np/pages/projects.html" />
+  <meta property="og:title" content="Projects Portfolio | Hansh Raj Joshi" />
+  <meta property="og:description" content="Explore projects built by Hansh Raj Joshi, software developer. Includes Blood Donation Portal, Expense Tracker, and detailed technologies used." />
+  <meta property="og:image" content="https://www.hanshrajjoshi.com.np/hansh.jpeg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="../styles/variables.css" />
   <link rel="stylesheet" href="../styles/main.css" />
   <link rel="stylesheet" href="../styles/projects.css" />
 </head>
 <body>
 
+<!-- ── NAV ── -->
 <nav>
-  <a class="nav-logo" href="../index.html">
-    <span>H</span> Hansh.
+  <a class="nav-logo" href="../index.html" id="nav-logo-link">
+    <span>H</span> Hansh Raj Joshi
   </a>
   <ul class="nav-links">
-    <li><a href="../index.html">Home</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="projects.html" class="active">Projects</a></li>
-    <li><a href="skills.html">Skills</a></li>
-    <li><a href="contact.html">Contact</a></li>
+    <li><a href="../index.html" id="nav-home-link">Home</a></li>
+    <li><a href="./about.html" id="nav-about-link">About</a></li>
+    <li><a href="./projects.html" class="active" id="nav-projects-link">Projects</a></li>
+    <li><a href="./certificates.html" id="nav-certificates-link">Certificates</a></li>
+    <li><a href="./skills.html" id="nav-skills-link">Skills</a></li>
+    <li><a href="./contact.html" id="nav-contact-link">Contact</a></li>
   </ul>
-  <a class="nav-cta" href="contact.html">Hire Me</a>
-  <button class="hamburger" aria-label="menu">
+  <a class="nav-cta" href="./contact.html" id="nav-cta-link">Hire Me</a>
+  <button class="hamburger" aria-label="Toggle menu" id="nav-hamburger-btn">
     <span></span><span></span><span></span>
   </button>
 </nav>
 
 <div class="page-wrapper">
 
-  <section class="page-hero" style="text-align:center; padding:5rem 5% 2rem; max-width:1200px; margin:0 auto;">
+  <!-- ── PAGE HERO ── -->
+  <section class="page-hero" aria-label="Page Header">
     <div class="section-label">My Work</div>
     <h1 class="section-title">Projects I've <em>Built</em></h1>
-    <p style="color:var(--text-muted);">A showcase of what I've created — from idea to deployment.</p>
+    <p>A showcase of what I've created — from idea to deployment.</p>
   </section>
-
-  <section class="projects-section">
+  
+  <!-- ── PROJECTS GRID ── -->
+  <section class="projects-section" aria-label="Project list">
     
     <!-- Project 1 -->
     <div class="project-card observe">
@@ -47,12 +69,14 @@
           </div>
         </div>
         <div class="proj-links">
-          <a href="https://github.com/hanshaj001/Blood_Donation_Project" target="_blank" class="btn btn-primary">GitHub →</a>
+          <a href="https://github.com/hanshaj001/Blood_Donation_Project" target="_blank" rel="noopener" class="btn btn-primary" id="project-card-blood-donation-link">GitHub →</a>
         </div>
       </div>
+      
       <p class="proj-desc">A responsive web platform designed to connect blood donors with patients in need. The portal streamlines the donation process — users can register as donors, find compatible donors by blood type, and get hospital/blood bank information. Built entirely on the frontend with a clean, accessible UI.</p>
+      
       <div class="proj-features">
-        <h4>Key Features</h4>
+        <h3>Key Features</h3>
         <ul>
           <li>Donor registration and profile pages</li>
           <li>Blood group filtering and search</li>
@@ -60,6 +84,7 @@
           <li>Clean and accessible user interface</li>
         </ul>
       </div>
+      
       <div class="proj-stack">
         <span class="tag">HTML</span>
         <span class="tag">CSS</span>
@@ -78,12 +103,14 @@
           </div>
         </div>
         <div class="proj-links">
-          <a href="https://github.com/hanshaj001/expense_tracker" target="_blank" class="btn btn-primary">GitHub →</a>
+          <a href="https://github.com/hanshaj001/expense_tracker" target="_blank" rel="noopener" class="btn btn-primary" id="project-card-expense-tracker-link">GitHub →</a>
         </div>
       </div>
+      
       <p class="proj-desc">A full-stack personal finance application to log daily income and expenses, categorise spending, and visualise financial trends. The backend is built with PHP and MySQL, offering secure user authentication, persistent data storage, and a real-time dashboard with spending summaries.</p>
+      
       <div class="proj-features">
-        <h4>Key Features</h4>
+        <h3>Key Features</h3>
         <ul>
           <li>User authentication (login/register)</li>
           <li>Add, edit & delete income/expense records</li>
@@ -92,6 +119,7 @@
           <li>Dashboard with balance summary</li>
         </ul>
       </div>
+      
       <div class="proj-stack">
         <span class="tag">PHP</span>
         <span class="tag">MySQL</span>
@@ -102,31 +130,36 @@
     </div>
 
   </section>
-
+  
   <!-- CTA -->
-  <section class="proj-cta">
-    <div class="proj-cta-inner">
+  <section class="proj-cta" aria-label="Call to action">
+    <div class="proj-cta-inner observe">
       <h2 class="section-title">Have a project <em>in mind?</em></h2>
       <p>I'm open to freelance work and collaborations. Let's build something together!</p>
-      <a href="contact.html" class="btn btn-accent">Get in Touch →</a>
+      <a href="contact.html" class="btn btn-accent" id="projects-cta-contact-btn">Get in Touch →</a>
     </div>
   </section>
 
-</div>
+</div><!-- end page-wrapper -->
 
+<!-- ── FOOTER ── -->
 <footer>
   <div class="footer-inner">
-    <div class="footer-logo">Hansh.</div>
+    <div class="footer-logo">Hansh Raj Joshi</div>
     <div class="footer-links">
-      <a href="../index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html">Projects</a>
-      <a href="contact.html">Contact</a>
+      <a href="../index.html" id="footer-home-link">Home</a>
+      <a href="./about.html" id="footer-about-link">About</a>
+      <a href="./projects.html" id="footer-projects-link">Projects</a>
+      <a href="./certificates.html" id="footer-certificates-link">Certificates</a>
+      <a href="./contact.html" id="footer-contact-link">Contact</a>
     </div>
-    <div class="footer-copy">© 2024 Hansh Raj Joshi</div>
+    <div class="footer-copy">© 2026 Hansh Raj Joshi. All rights reserved.</div>
   </div>
 </footer>
 
-<script src="../js/nav.js"></script>
+<!-- Shared JavaScript files -->
+<script src="../js/main.js"></script>
+<script src="../js/animations.js"></script>
+
 </body>
 </html>

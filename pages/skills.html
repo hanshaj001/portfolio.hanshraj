@@ -3,49 +3,74 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Skills — Hansh Raj Joshi</title>
+  <title>Skills & Technologies | Hansh Raj Joshi</title>
+  <meta name="description" content="Discover the programming languages, database systems, and developer tools Hansh Raj Joshi specializes in, such as JavaScript, PHP, Java, MySQL, and Git." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.hanshrajjoshi.com.np/pages/skills.html" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.hanshrajjoshi.com.np/pages/skills.html" />
+  <meta property="og:title" content="Skills & Technologies | Hansh Raj Joshi" />
+  <meta property="og:description" content="Discover the programming languages, database systems, and developer tools Hansh Raj Joshi specializes in, such as JavaScript, PHP, Java, MySQL, and Git." />
+  <meta property="og:image" content="https://www.hanshrajjoshi.com.np/hansh.jpeg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="../styles/variables.css" />
   <link rel="stylesheet" href="../styles/main.css" />
   <link rel="stylesheet" href="../styles/skills.css" />
 </head>
 <body>
 
+<!-- ── NAV ── -->
 <nav>
-  <a class="nav-logo" href="../index.html">
-    <span>H</span> Hansh.
+  <a class="nav-logo" href="../index.html" id="nav-logo-link">
+    <span>H</span> Hansh Raj Joshi
   </a>
   <ul class="nav-links">
-    <li><a href="../index.html">Home</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="projects.html">Projects</a></li>
-    <li><a href="skills.html" class="active">Skills</a></li>
-    <li><a href="contact.html">Contact</a></li>
+    <li><a href="../index.html" id="nav-home-link">Home</a></li>
+    <li><a href="./about.html" id="nav-about-link">About</a></li>
+    <li><a href="./projects.html" id="nav-projects-link">Projects</a></li>
+    <li><a href="./certificates.html" id="nav-certificates-link">Certificates</a></li>
+    <li><a href="./skills.html" class="active" id="nav-skills-link">Skills</a></li>
+    <li><a href="./contact.html" id="nav-contact-link">Contact</a></li>
   </ul>
-  <a class="nav-cta" href="contact.html">Hire Me</a>
-  <button class="hamburger" aria-label="menu">
+  <a class="nav-cta" href="./contact.html" id="nav-cta-link">Hire Me</a>
+  <button class="hamburger" aria-label="Toggle menu" id="nav-hamburger-btn">
     <span></span><span></span><span></span>
   </button>
 </nav>
 
 <div class="page-wrapper">
 
-  <section class="page-hero" style="text-align:center; padding:5rem 5% 2rem; max-width:1200px; margin:0 auto;">
+  <!-- ── PAGE HERO ── -->
+  <section class="page-hero" aria-label="Page Header">
     <div class="section-label">My Toolkit</div>
     <h1 class="section-title">Skills & <em>Technologies</em></h1>
-    <p style="color:var(--text-muted);">The tools and languages I use to bring ideas to life.</p>
+    <p>The tools and languages I use to bring ideas to life.</p>
   </section>
-
-  <section class="skills-section">
-
+  
+  <!-- ── SKILLS PROGRESS GRIDS ── -->
+  <section class="skills-section" aria-label="Skills Breakdowns">
+    
+    <!-- Languages Column -->
     <div class="skills-col observe">
       <div class="section-label">Languages</div>
-      <h3 class="skills-group-title">Programming Languages</h3>
+      <h2 class="skills-group-title">Programming Languages</h2>
       <div class="skills-list">
         <div class="skill-item">
           <div class="skill-info">
             <span class="skill-icon">🟡</span>
             <span>JavaScript</span>
           </div>
-          <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="--w:75%"></div>
+          </div>
           <span class="skill-pct">75%</span>
         </div>
         <div class="skill-item">
@@ -53,7 +78,9 @@
             <span class="skill-icon">🐘</span>
             <span>PHP</span>
           </div>
-          <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="--w:70%"></div>
+          </div>
           <span class="skill-pct">70%</span>
         </div>
         <div class="skill-item">
@@ -61,7 +88,9 @@
             <span class="skill-icon">☕</span>
             <span>Java</span>
           </div>
-          <div class="skill-bar"><div class="skill-fill" style="--w:60%"></div></div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="--w:60%"></div>
+          </div>
           <span class="skill-pct">60%</span>
         </div>
         <div class="skill-item">
@@ -69,22 +98,27 @@
             <span class="skill-icon">🌐</span>
             <span>HTML &amp; CSS</span>
           </div>
-          <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="--w:90%"></div>
+          </div>
           <span class="skill-pct">90%</span>
         </div>
       </div>
     </div>
-
+  
+    <!-- Databases & Tools Column -->
     <div class="skills-col observe">
-      <div class="section-label">Database</div>
-      <h3 class="skills-group-title">Database & Tools</h3>
+      <div class="section-label">Database & Tools</div>
+      <h2 class="skills-group-title">Databases & Utilities</h2>
       <div class="skills-list">
         <div class="skill-item">
           <div class="skill-info">
             <span class="skill-icon">🗄️</span>
             <span>MySQL</span>
           </div>
-          <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="--w:70%"></div>
+          </div>
           <span class="skill-pct">70%</span>
         </div>
         <div class="skill-item">
@@ -92,7 +126,9 @@
             <span class="skill-icon">📊</span>
             <span>DBMS Concepts</span>
           </div>
-          <div class="skill-bar"><div class="skill-fill" style="--w:72%"></div></div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="--w:72%"></div>
+          </div>
           <span class="skill-pct">72%</span>
         </div>
         <div class="skill-item">
@@ -100,7 +136,9 @@
             <span class="skill-icon">🐙</span>
             <span>Git &amp; GitHub</span>
           </div>
-          <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="--w:75%"></div>
+          </div>
           <span class="skill-pct">75%</span>
         </div>
         <div class="skill-item">
@@ -108,16 +146,17 @@
             <span class="skill-icon">💻</span>
             <span>VS Code</span>
           </div>
-          <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="--w:88%"></div>
+          </div>
           <span class="skill-pct">88%</span>
         </div>
       </div>
     </div>
-
   </section>
-
-  <!-- Tag cloud -->
-  <section class="tag-cloud-section observe">
+  
+  <!-- Tag Cloud -->
+  <section class="tag-cloud-section observe" aria-label="Tag Cloud of All Skills">
     <div class="section-label" style="justify-content:center">All Skills</div>
     <h2 class="section-title" style="text-align:center">My Full <em>Skill Set</em></h2>
     <div class="tag-cloud">
@@ -136,34 +175,26 @@
     </div>
   </section>
 
-</div>
+</div><!-- end page-wrapper -->
 
+<!-- ── FOOTER ── -->
 <footer>
   <div class="footer-inner">
-    <div class="footer-logo">Hansh.</div>
+    <div class="footer-logo">Hansh Raj Joshi</div>
     <div class="footer-links">
-      <a href="../index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html">Projects</a>
-      <a href="contact.html">Contact</a>
+      <a href="../index.html" id="footer-home-link">Home</a>
+      <a href="./about.html" id="footer-about-link">About</a>
+      <a href="./projects.html" id="footer-projects-link">Projects</a>
+      <a href="./certificates.html" id="footer-certificates-link">Certificates</a>
+      <a href="./contact.html" id="footer-contact-link">Contact</a>
     </div>
-    <div class="footer-copy">© 2024 Hansh Raj Joshi</div>
+    <div class="footer-copy">© 2026 Hansh Raj Joshi. All rights reserved.</div>
   </div>
 </footer>
 
-<script src="../js/nav.js"></script>
-<script>
-  // animate skill bars when in view
-  const fills = document.querySelectorAll('.skill-fill');
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        e.target.style.width = getComputedStyle(e.target).getPropertyValue('--w');
-        io.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.3 });
-  fills.forEach(f => io.observe(f));
-</script>
+<!-- Shared JavaScript files -->
+<script src="../js/main.js"></script>
+<script src="../js/animations.js"></script>
+
 </body>
 </html>

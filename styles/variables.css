@@ -1,0 +1,35 @@
+/* variables.css — Global design system tokens */
+
+:root {
+  /* Color Palette (Forest Green + Gold + Sleek Neutrals) */
+  --bg: #ffffff;
+  --bg-soft: #f8f7f5;
+  --text: #111111;
+  --text-muted: #666666;
+  --accent: #e8a020;
+  --accent-dark: #c5841a;
+  --green: #1a3a2a;
+  --green-light: #2d5a3d;
+  --border: #e5e5e5;
+  --card-bg: #ffffff;
+  
+  /* Shadows */
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
+  --shadow-hover: 0 12px 40px rgba(0, 0, 0, 0.13);
+  
+  /* Spacing Scale */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2.5rem;
+  --spacing-xl: 4rem;
+  --spacing-xxl: 5rem;
+  
+  /* Border Radius */
+  --radius: 16px;
+  --radius-sm: 8px;
+  
+  /* Typography */
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Outfit', 'DM Sans', sans-serif;
+}

@@ -3,25 +3,45 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About — Hansh Raj Joshi</title>
+  <title>About Hansh Raj Joshi | Software Developer Portfolio</title>
+  <meta name="description" content="Learn more about Hansh Raj Joshi, a software developer pursuing BCSIT at Uniglobe College, Kathmandu, Nepal. View his educational background, achievements, and training details." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.hanshrajjoshi.com.np/pages/about.html" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.hanshrajjoshi.com.np/pages/about.html" />
+  <meta property="og:title" content="About Hansh Raj Joshi | Software Developer Portfolio" />
+  <meta property="og:description" content="Learn more about Hansh Raj Joshi, a software developer pursuing BCSIT at Uniglobe College, Kathmandu, Nepal." />
+  <meta property="og:image" content="https://www.hanshrajjoshi.com.np/hansh.jpeg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="../styles/variables.css" />
   <link rel="stylesheet" href="../styles/main.css" />
   <link rel="stylesheet" href="../styles/about.css" />
 </head>
 <body>
 
+<!-- ── NAV ── -->
 <nav>
-  <a class="nav-logo" href="../index.html">
-    <span>H</span> Hansh.
+  <a class="nav-logo" href="../index.html" id="nav-logo-link">
+    <span>H</span> Hansh Raj Joshi
   </a>
   <ul class="nav-links">
-    <li><a href="../index.html">Home</a></li>
-    <li><a href="about.html" class="active">About</a></li>
-    <li><a href="projects.html">Projects</a></li>
-    <li><a href="skills.html">Skills</a></li>
-    <li><a href="contact.html">Contact</a></li>
+    <li><a href="../index.html" id="nav-home-link">Home</a></li>
+    <li><a href="./about.html" class="active" id="nav-about-link">About</a></li>
+    <li><a href="./projects.html" id="nav-projects-link">Projects</a></li>
+    <li><a href="./certificates.html" id="nav-certificates-link">Certificates</a></li>
+    <li><a href="./skills.html" id="nav-skills-link">Skills</a></li>
+    <li><a href="./contact.html" id="nav-contact-link">Contact</a></li>
   </ul>
-  <a class="nav-cta" href="contact.html">Hire Me</a>
-  <button class="hamburger" aria-label="menu">
+  <a class="nav-cta" href="./contact.html" id="nav-cta-link">Hire Me</a>
+  <button class="hamburger" aria-label="Toggle menu" id="nav-hamburger-btn">
     <span></span><span></span><span></span>
   </button>
 </nav>
@@ -29,54 +49,56 @@
 <div class="page-wrapper">
 
   <!-- ── PAGE HERO ── -->
-  <section class="page-hero">
+  <section class="page-hero" aria-label="Page Header">
     <div class="section-label">Get to know me</div>
     <h1 class="section-title">Who is <em>Hansh Raj Joshi?</em></h1>
     <p>Developer · Student · Builder</p>
   </section>
-
+  
   <!-- ── ABOUT CONTENT ── -->
-  <section class="about-layout">
-    <div class="about-avatar-col">
-      <div class="about-avatar">HRJ</div>
+  <section class="about-layout" aria-label="About detailed description">
+    <div class="about-avatar-col observe">
+      <div class="about-avatar">
+        <img src="../hansh.jpeg" alt="Hansh Raj Joshi Profile Portrait" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+      </div>
       <div class="about-meta-card">
         <div class="meta-row"><span>📍</span> Kathmandu, Nepal</div>
-        <div class="meta-row"><span>🎓</span> BCSiT — Uniglobe College</div>
+        <div class="meta-row"><span>🎓</span> BCSIT — Uniglobe College</div>
         <div class="meta-row"><span>💼</span> Open to Opportunities</div>
-        <div class="meta-row"><span>✉️</span> joshihanshraj635@gmail.com</div>
+        <div class="meta-row"><span>✉️</span> <a href="mailto:joshihanshraj635@gmail.com">joshihanshraj635@gmail.com</a></div>
       </div>
       <div class="social-btns">
-        <a href="https://www.linkedin.com/in/hansh-raj-joshi-356331326/" target="_blank" class="btn btn-primary">LinkedIn →</a>
-        <a href="https://github.com/hanshaj001" target="_blank" class="btn btn-outline">GitHub →</a>
+        <a href="https://www.linkedin.com/in/hansh-raj-joshi-356331326/" target="_blank" rel="noopener" class="btn btn-primary" id="about-linkedin-link">LinkedIn →</a>
+        <a href="https://github.com/hanshaj001" target="_blank" rel="noopener" class="btn btn-outline" id="about-github-link">GitHub →</a>
       </div>
     </div>
-
+  
     <div class="about-text-col">
       <div class="section-label">My Story</div>
       <h2 class="about-heading">Passionate about building <em>meaningful</em> software.</h2>
-      <p>I'm Hansh Raj Joshi, a software developer currently pursuing my BCSiT degree at Uniglobe College, Kathmandu, Nepal. My journey in tech started with curiosity — breaking apart websites to understand how they worked — and turned into a passion for creating things from scratch.</p>
+      <p>I'm Hansh Raj Joshi, a software developer currently pursuing my BCSIT degree at Uniglobe College, Kathmandu, Nepal. My journey in tech started with curiosity — breaking apart websites to understand how they worked — and turned into a passion for creating things from scratch.</p>
       <p>I've built full-stack web applications including a <strong>Blood Donation Portal</strong> and an <strong>Expense Tracker</strong>, working across the entire stack from database design with MySQL to PHP backends and responsive JavaScript frontends.</p>
-      <p>Beyond code, I actively participate in workshops and training programs. I've attended multiple workshops organised by Uniglobe College and completed AI training through Skill Labs, always looking to expand my horizons.</p>
-
+      <p>Beyond code, I actively participate in workshops and training programs. I've completed AI training through Skill Labs and attended multiple workshops organised by Uniglobe College, always looking to expand my horizons.</p>
+  
       <!-- Education -->
       <div class="about-section">
         <div class="section-label">Education</div>
         <div class="edu-card observe">
           <div class="edu-icon">🎓</div>
           <div>
-            <h4>Bachelor of Computer Science & IT (BCSiT)</h4>
+            <h3>Bachelor of Computer Science & IT (BCSIT)</h3>
             <p>Uniglobe College, Kathmandu, Nepal</p>
             <span class="tag">Currently Pursuing</span>
           </div>
         </div>
       </div>
-
-      <!-- Certificates -->
+  
+      <!-- Certifications Summary -->
       <div class="about-section">
         <div class="section-label">Certifications & Workshops</div>
         <div class="cert-grid">
           <div class="cert-item observe">
-            <span class="cert-icon">🏅</span>
+            <span class="cert-icon">🤖</span>
             <div>
               <strong>AI Training</strong>
               <p>Skill Labs</p>
@@ -90,25 +112,33 @@
             </div>
           </div>
         </div>
+        <div style="margin-top: 1.5rem;">
+          <a href="certificates.html" class="learn-more" id="about-view-certs-link">View Full Credentials & Certificates →</a>
+        </div>
       </div>
     </div>
   </section>
 
-</div>
+</div><!-- end page-wrapper -->
 
+<!-- ── FOOTER ── -->
 <footer>
   <div class="footer-inner">
-    <div class="footer-logo">Hansh.</div>
+    <div class="footer-logo">Hansh Raj Joshi</div>
     <div class="footer-links">
-      <a href="../index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html">Projects</a>
-      <a href="contact.html">Contact</a>
+      <a href="../index.html" id="footer-home-link">Home</a>
+      <a href="./about.html" id="footer-about-link">About</a>
+      <a href="./projects.html" id="footer-projects-link">Projects</a>
+      <a href="./certificates.html" id="footer-certificates-link">Certificates</a>
+      <a href="./contact.html" id="footer-contact-link">Contact</a>
     </div>
-    <div class="footer-copy">© 2024 Hansh Raj Joshi</div>
+    <div class="footer-copy">© 2026 Hansh Raj Joshi. All rights reserved.</div>
   </div>
 </footer>
 
-<script src="../js/nav.js"></script>
+<!-- Shared JavaScript files -->
+<script src="../js/main.js"></script>
+<script src="../js/animations.js"></script>
+
 </body>
 </html>
