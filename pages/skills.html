@@ -19,6 +19,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" />
   
   <!-- CSS Stylesheets -->
   <link rel="stylesheet" href="../styles/variables.css" />
@@ -55,103 +56,51 @@
     <p>The tools and languages I use to bring ideas to life.</p>
   </section>
   
-  <!-- ── SKILLS PROGRESS GRIDS ── -->
+  <!-- ── SKILLS GRID ── -->
   <section class="skills-section" aria-label="Skills Breakdowns">
     
     <!-- Languages Column -->
     <div class="skills-col observe">
       <div class="section-label">Languages</div>
       <h2 class="skills-group-title">Programming Languages</h2>
-      <div class="skills-list">
-        <div class="skill-item">
-          <div class="skill-info">
-            <span class="skill-icon">🟡</span>
-            <span>JavaScript</span>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-fill" style="--w:75%"></div>
-          </div>
-          <span class="skill-pct">75%</span>
-        </div>
-        <div class="skill-item">
-          <div class="skill-info">
-            <span class="skill-icon">🐘</span>
-            <span>PHP</span>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-fill" style="--w:70%"></div>
-          </div>
-          <span class="skill-pct">70%</span>
-        </div>
-        <div class="skill-item">
-          <div class="skill-info">
-            <span class="skill-icon">☕</span>
-            <span>Java</span>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-fill" style="--w:60%"></div>
-          </div>
-          <span class="skill-pct">60%</span>
-        </div>
-        <div class="skill-item">
-          <div class="skill-info">
-            <span class="skill-icon">🌐</span>
-            <span>HTML &amp; CSS</span>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-fill" style="--w:90%"></div>
-          </div>
-          <span class="skill-pct">90%</span>
-        </div>
-      </div>
+      <ul class="skill-list">
+        <li class="skill-item">
+          <span class="skill-icon"><i class="fa-brands fa-js"></i></span>
+          <span class="skill-label">JavaScript</span>
+        </li>
+        <li class="skill-item">
+          <span class="skill-icon"><i class="fa-brands fa-php"></i></span>
+          <span class="skill-label">PHP</span>
+        </li>
+        <li class="skill-item">
+          <span class="skill-icon"><i class="fa-brands fa-java"></i></span>
+          <span class="skill-label">Java</span>
+        </li>
+        <li class="skill-item">
+          <span class="skill-icon"><i class="fa-brands fa-html5"></i></span>
+          <span class="skill-label">HTML &amp; CSS</span>
+        </li>
+      </ul>
     </div>
   
     <!-- Databases & Tools Column -->
     <div class="skills-col observe">
-      <div class="section-label">Database & Tools</div>
-      <h2 class="skills-group-title">Databases & Utilities</h2>
-      <div class="skills-list">
-        <div class="skill-item">
-          <div class="skill-info">
-            <span class="skill-icon">🗄️</span>
-            <span>MySQL</span>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-fill" style="--w:70%"></div>
-          </div>
-          <span class="skill-pct">70%</span>
-        </div>
-        <div class="skill-item">
-          <div class="skill-info">
-            <span class="skill-icon">📊</span>
-            <span>DBMS Concepts</span>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-fill" style="--w:72%"></div>
-          </div>
-          <span class="skill-pct">72%</span>
-        </div>
-        <div class="skill-item">
-          <div class="skill-info">
-            <span class="skill-icon">🐙</span>
-            <span>Git &amp; GitHub</span>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-fill" style="--w:75%"></div>
-          </div>
-          <span class="skill-pct">75%</span>
-        </div>
-        <div class="skill-item">
-          <div class="skill-info">
-            <span class="skill-icon">💻</span>
-            <span>VS Code</span>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-fill" style="--w:88%"></div>
-          </div>
-          <span class="skill-pct">88%</span>
-        </div>
-      </div>
+      <div class="section-label">Database &amp; Tools</div>
+      <h2 class="skills-group-title">Databases &amp; Utilities</h2>
+      <ul class="skill-list">
+        <li class="skill-item">
+          <span class="skill-icon"><i class="fa-solid fa-database"></i></span>
+          <span class="skill-label">MySQL</span>
+        </li>
+        <li class="skill-item">
+          <span class="skill-icon"><i class="fa-solid fa-layer-group"></i></span>
+          <span class="skill-label">DBMS Concepts</span>
+        </li>
+        <li class="skill-item">
+          <span class="skill-icon"><i class="fa-brands fa-github"></i></span>
+          <span class="skill-label">Git &amp; GitHub</span>
+        </li>
+      </ul>
     </div>
   </section>
   
@@ -168,7 +117,7 @@
       <span class="tc-tag tc-sm">MySQL</span>
       <span class="tc-tag tc-md">Git</span>
       <span class="tc-tag tc-sm">GitHub</span>
-      <span class="tc-tag tc-sm">VS Code</span>
+
       <span class="tc-tag tc-sm">DBMS</span>
       <span class="tc-tag tc-sm">REST APIs</span>
       <span class="tc-tag tc-sm">Responsive Design</span>
