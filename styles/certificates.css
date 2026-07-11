@@ -57,7 +57,7 @@
   transition: all 0.3s ease;
 }
 
-.cert-card:hover class .cert-icon-wrapper {
+.cert-card:hover .cert-icon-wrapper {
   background: rgba(232, 160, 32, 0.1);
   border-color: var(--accent);
 }
@@ -87,8 +87,13 @@
 }
 
 .cert-issuer::before {
-  content: '🏫';
+  content: '\f19d';
+  font-family: 'Font Awesome 6 Free';
+  font-weight: 900;
   font-size: 0.9rem;
+  display: inline-block;
+  margin-right: 0.35rem;
+  color: var(--accent);
 }
 
 .cert-footer {
