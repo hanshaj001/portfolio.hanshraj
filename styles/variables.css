@@ -30,6 +30,6 @@
   --radius-sm: 8px;
   
   /* Typography */
-  --font-serif: 'Playfair Display', Georgia, serif;
-  --font-sans: 'Outfit', 'DM Sans', sans-serif;
+  --font-serif: 'Poppins', sans-serif;
+  --font-sans: 'Poppins', sans-serif;
 }
